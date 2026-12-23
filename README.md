@@ -1,6 +1,6 @@
-# AayJayZee
+![banner](https://raw.githubusercontent.com/aayjayzee/aayjayzee/main/banner.jpg)
 
-![PS1 Ali](https://raw.githubusercontent.com/aayjayzee/aayjayzee/main/avatar.jpg)
+# AayJayZee
 
 A small developer who makes games and vibe-codes little projects.
 
@@ -9,7 +9,3 @@ A small developer who makes games and vibe-codes little projects.
 - [Kalamehjo - Persian Wordle](https://myket.ir/app/ir.ajz.kalamehjo)
 - [Beat Drop](https://myket.ir/app/ir.ajz.beatdrop)
 - [Bapar Bapar](https://myket.ir/app/ir.ajz.jumpjump3d)
-
-## PS1 Alley
-
-A snowy Iranian alley in PlayStation 1 style, built with Three.js.
