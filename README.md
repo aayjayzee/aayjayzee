@@ -1,16 +1,15 @@
-## Hi there 👋
+# AayJayZee
 
-<!--
-**aayjayzee/aayjayzee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![PS1 Ali](https://raw.githubusercontent.com/aayjayzee/aayjayzee/main/avatar.jpg)
 
-Here are some ideas to get you started:
+A small developer who makes games and vibe-codes little projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Games
+
+- [Kalamehjo - Persian Wordle](https://myket.ir/app/ir.ajz.kalamehjo)
+- [Beat Drop](https://myket.ir/app/ir.ajz.beatdrop)
+- [Bapar Bapar](https://myket.ir/app/ir.ajz.jumpjump3d)
+
+## PS1 Alley
+
+A snowy Iranian alley in PlayStation 1 style, built with Three.js.
